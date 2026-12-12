@@ -41,13 +41,13 @@ My comprehensive documentation of security labs, TryHackMe exercises, KC7 threat
 ## 🔧 Tools
 
 ### Cloud & SIEM
-![Microsoft Sentinel](https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
-![KQL](https://img.shields.io/badge/-KQL-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
-![Azure Data Explorer](https://img.shields.io/badge/-Azure_Data_Explorer-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white)
+[![Microsoft Sentinel](https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)](https://github.com/bianfk/Cybersecurity-Portfolio/tree/main/TryHackMe/Defending%20Azure)
+[![KQL](https://img.shields.io/badge/-KQL-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)](https://github.com/bianfk/Cybersecurity-Portfolio/tree/main/KC7%20Investigations)
+[![Azure Data Explorer](https://img.shields.io/badge/-Azure_Data_Explorer-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white)](https://github.com/bianfk/Cybersecurity-Portfolio/tree/main/KC7%20Investigations)
 ![Splunk](https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white)
 
 ### Endpoint & Network
-![Microsoft Defender](https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white)
+[![Microsoft Defender](https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white)](https://github.com/bianfk/Cybersecurity-Portfolio/tree/main/TryHackMe/Defending%20Azure)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white)
 ![Suricata](https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white)
 ![Nmap](https://img.shields.io/badge/-Nmap-000000?&style=for-the-badge&logo=nmap&logoColor=white)
