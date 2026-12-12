@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Bian (Fidele)!
 
-<a href="https://linkedin.com/in/bian-kouassi"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bian-kouassi"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 I'm deeply passionate about technology and driven by a desire to solve complex problems through logical thinking and continuous learning. I believe in the power of curiosity, resilience, and hands-on practice to master the craft of cybersecurity.
 
