@@ -1,4 +1,5 @@
 # 👋 Hi, I'm Bian (Fidele)!
+
 <a href="https://linkedin.com/in/bian-kouassi"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 I'm deeply passionate about technology and driven by a desire to solve complex problems through logical thinking and continuous learning. I believe in the power of curiosity, resilience, and hands-on practice to master the craft of cybersecurity.
@@ -7,55 +8,53 @@ I'm deeply passionate about technology and driven by a desire to solve complex p
 
 ## 🎯 Objective
 
-With a foundation in computer science and a **CompTIA Security+ certification** under my belt, I've built a strong understanding of core security principles, risk management, and threat mitigation. I'm now actively pursuing a role as a **Tier 1 SOC Analyst** — where I can apply my skills to detect, investigate, and respond to cyber threats in real-world environments.
+With over 10 years of experience in IT troubleshooting and a **CompTIA Security+ certification**, I have built a strong foundation in networking, risk management, and threat mitigation. I am now actively pursuing a role as a **Cloud SOC Analyst** — where I can apply my skills to detect, investigate, and respond to cyber threats in cloud environments.
 
-My long-term goal is to grow into an **AI Security Analyst**, leveraging machine learning and automation to enhance threat detection, incident response, and proactive defense strategies. I'm particularly interested in how AI can be used to identify patterns, reduce alert fatigue, and outpace evolving adversaries.
+My long-term goal is to grow into an **AI Security Engineer**, leveraging my cloud security foundation to secure AI systems, LLMs, and autonomous agents. I am particularly interested in how AI is changing the threat landscape and how defenders can use behavioral analytics to outpace automated adversaries.
 
-I continue to sharpen my skills through hands-on labs, threat hunting exercises, and continuous learning — staying current with the evolving threat landscape and defensive technologies.
+I continue to sharpen my skills through hands-on labs (TryHackMe, KC7), threat hunting exercises, and continuous learning — staying current with the evolving threat landscape and cloud-native defense technologies.
 
 ---
 
 ## 📘 Portfolio
 
-🛡️ [Cybersecurity Portfolio](https://github.com/bianfk/cybersecurity-portfolio)  
-My comprehensive documentation of security labs, TryHackMe exercises, malware analysis notes, and practical projects — built while studying for CompTIA Security+ and developing threat detection capabilities.
+🛡️ **[Cybersecurity Portfolio](https://github.com/bianfk/Cybersecurity-Portfolio)**  
+My comprehensive documentation of security labs, TryHackMe exercises, KC7 threat hunting investigations, threat intel observations, and practical projects — built while studying for CompTIA Security+ and the Microsoft SC-200.
 
 ---
 
 ## 🛠️ Skills
 
-| Skill                                         | Associated Project         |
+| Skill | Associated Project |
 |-----------------------------------------------|----------------------------|
-| SQL                                           | SOC-Projects               |
-| SIEM Implementation and Log Analysis          | SOC-Projects               |
-| Network Traffic Monitoring and Attack Detection | SOC-Projects             |
-| Security Automation with Shuffle SOAR         | SOC-Projects               |
-| Incident Response Planning and Execution      | SOC-Projects               |
-| Scripting and Automation for Threat Mitigation | SOC-Projects             |
-| Threat Intelligence & Indicator Analysis      | SOC-Projects               |
-| Vulnerability Assessment & Risk Analysis      | SOC-Projects               |
+| KQL (Kusto Query Language) & Log Analysis | Defending Azure / KC7 |
+| Cloud SIEM (Microsoft Sentinel) | Defending Azure |
+| Endpoint Detection & Response (Defender XDR) | Defending Azure |
+| Threat Hunting & Incident Investigation | KC7 Simulations |
+| Network Traffic Monitoring (Wireshark, tcpdump) | TryHackMe Labs |
+| Incident Response Lifecycle | TryHackMe Labs |
+| Threat Intelligence & IOC Analysis | Threat Intel Observations |
+| Vulnerability Management & Hardening | TryHackMe Labs |
 
 ---
 
 ## 🔧 Tools
 
-### Network
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white)
-![Suricata](https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white)
-
-### Endpoint
-![Microsoft Defender](https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white)
-
-### SIEM
+### Cloud & SIEM
 ![Microsoft Sentinel](https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
+![KQL](https://img.shields.io/badge/-KQL-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
+![Azure Data Explorer](https://img.shields.io/badge/-Azure_Data_Explorer-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Splunk](https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white)
 
-### Cloud (Azure) *(in progress)*
-![Azure](https://img.shields.io/badge/-Microsoft_Azure-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure AD](https://img.shields.io/badge/-Azure_Active_Directory-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white)
+### Endpoint & Network
+![Microsoft Defender](https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white)
+![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white)
+![Suricata](https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white)
+![Nmap](https://img.shields.io/badge/-Nmap-000000?&style=for-the-badge&logo=nmap&logoColor=white)
 
-### AI & Automation *(in progress)*
+### AI & Automation *(In Progress)*
 ![Python](https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=Python&logoColor=white)
+![Microsoft Security Copilot](https://img.shields.io/badge/-Security_Copilot-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white)
 
 ---
 
@@ -64,11 +63,4 @@ My comprehensive documentation of security labs, TryHackMe exercises, malware an
 [![Google Certificate](https://img.shields.io/badge/Google-Cybersecurity-blue?logo=google)](https://coursera.org/share/57c87532da7e695690247e0e36e4b408)
 [![Security+](https://img.shields.io/badge/Security%2B-grey?logo=comptia&logoColor=white&logoSize=auto&labelColor=red)](https://www.credly.com/badges/94fc19b2-68ef-40ce-b40f-635b0ded9f29/public_url)
 
-**Current Focus:** Microsoft Azure — building hands-on expertise in Azure security services (Sentinel, Defender, Azure AD), cloud-native threat detection, and automation to strengthen cloud security capabilities.
-
----
-
-
-## 📫 Let's Connect
-
----
+**Current Focus:** Microsoft **SC-200 (Security Operations Analyst)** — building hands-on expertise in Microsoft Sentinel, Defender XDR, KQL, and cloud-native threat detection to strengthen cloud security capabilities.
